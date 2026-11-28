@@ -1,0 +1,8 @@
+numpy
+scipy
+opencv-python
+scikit-image>=0.22
+scikit-learn
+matplotlib
+pillow
+joblib
